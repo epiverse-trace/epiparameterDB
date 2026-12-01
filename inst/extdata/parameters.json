@@ -7711,6 +7711,62 @@
   "notes": "This data comes from the entire period of the west africa ebola outbreak up to the point the paper was published (Dec 2013 - 25 Nov 2014). The methods fitting are reported in another paper: DOI: 10.1056/NEJMoa1411100"
 },
 {
+  "disease": "Ebola Virus Disease",
+  "pathogen": "Ebola Virus Sudan",
+  "epi_name": "basic reproduction number",
+  "probability_distribution": {
+    "prob_distribution": null,
+    "parameters": { },
+    "offset": 0
+  },
+  "summary_statistics": {
+    "mean": 2.4,
+    "mean_ci_limits": [1.7, 3.3],
+    "mean_ci": 95
+  },
+  "citation": {
+    "author": [
+      {
+        "given": "Valentina",
+        "family": "Marziano"
+      },
+      {
+        "given": "Giorgio",
+        "family": "Guzzetta"
+      },
+      {
+        "given": "Ira",
+        "family": "Longini"
+      },
+      {
+        "given": "Stefano",
+        "family": "Merler"
+      }
+    ],
+    "title": "Estimates of Serial Interval and Reproduction Number of Sudan Virus, Uganda, August-November 2022",
+    "journal": "Emerging Infectious Diseases",
+    "year": 2023,
+    "pmid": 37347815,
+    "doi": "10.3201/eid2907.221718"
+  },
+  "metadata": {
+    "units": "No units",
+    "sample_size": 80,
+    "region": "Mubende, Uganda",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": null
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "The basic reproduction number was estimated with the renewal equation (Cori et al. 2013) from the epidemic curve by symptom onset in Mubende District (63 confirmed and 17 probable cases as of 2 November 2022), using the serial interval estimated from 12 infector-infectee pairs in the 2022 outbreak (Weibull, mean 11.7 days, 95% CI 8.2-15.8) as a proxy for the generation time. Using the serial interval from the 2000-2001 Gulu outbreak (24 pairs, mean 12.0 days, 95% CI 10.0-14.2) gave R0 = 2.7 (95% CI 1.9-3.5). The first case in each district was assumed to be imported. The authors note that the small number of cases leads to broad uncertainty and that superspreading may bias the estimate upwards."
+},
+{
   "disease": "MERS",
   "pathogen": "MERS-CoV",
   "epi_name": "incubation period",

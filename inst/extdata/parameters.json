@@ -2215,6 +2215,186 @@
   "notes": "The basic reproduction number (mean) and dispersion parameter (k) were estimated jointly by fitting a single-type branching process model to the distribution of observed cluster sizes using the epichains R package, the same method the study applied to H5N1. Estimates are posterior medians with 95% credible intervals and include confirmed cases only. Data are the 89 confirmed human cases of the 2003 avian influenza A(H7N7) outbreak in the Netherlands, assumed to comprise 84 independent spillover cases, one cluster of 3 (one spillover case and two household members) and one cluster of 2 (one spillover case and one household member). 86 (97%) cases were exposed via infected poultry and 3 (3%) were household contacts of confirmed cases with no known exposure to infected poultry. The dispersion estimate implies that 3.9% of cases were responsible for 96.1% of all secondary transmissions. The authors note that the basic reproduction number may be higher than estimated, because 33 of 56 (58.9%) household contacts of PCR-positive poultry workers had detectable antibodies against H7, suggesting household transmission was undercounted. This outbreak is included in the study as an epidemiological comparator for the 2024-2025 US H5N1 outbreak because of the similar high proportion of cases presenting with conjunctivitis."
 },
 {
+  "disease": "Influenza",
+  "pathogen": "Influenza-A-H1N1pdm",
+  "epi_name": "basic reproduction number",
+  "probability_distribution": {
+    "prob_distribution": null,
+    "parameters": { },
+    "offset": 0
+  },
+  "summary_statistics": {
+    "median": 1.46,
+    "quantile_values": [1.30, 1.70],
+    "quantile_names": ["25", "75"]
+  },
+  "citation": {
+    "author": [
+      {
+        "given": "Matthew",
+        "family": "Biggerstaff"
+      },
+      {
+        "given": "Simon",
+        "family": "Cauchemez"
+      },
+      {
+        "given": "Carrie",
+        "family": "Reed"
+      },
+      {
+        "given": "Manoj",
+        "family": "Gambhir"
+      },
+      {
+        "given": "Lyn",
+        "family": "Finelli"
+      }
+    ],
+    "title": "Estimates of the reproduction number for seasonal, pandemic, and zoonotic influenza: a systematic review of the literature",
+    "journal": "BMC Infectious Diseases",
+    "year": 2014,
+    "pmid": 25186370,
+    "doi": "10.1186/1471-2334-14-480"
+  },
+  "metadata": {
+    "units": "No units",
+    "sample_size": null,
+    "region": "Global",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": null
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "Median reproduction number for the 2009 A(H1N1)pdm09 pandemic, pooled across 78 reproduction number values reported in 57 studies identified by a systematic review of PubMed from 1950 to 16 January 2013 (English language articles only). The interquartile range (1.30-1.70) is stored as the 25th and 75th quantiles. Median values were similar across the two waves of illness: 1.46 for the first wave and 1.48 for the second. The review recorded for each estimate whether it was a basic (R0) or effective (Re) reproduction number, but the reported median combines both types, so this value is not a pure basic reproduction number. For comparison, the review reported median reproduction numbers of 1.28 (IQR 1.19-1.37) for seasonal influenza, 1.80 (IQR 1.47-2.27) for the 1918 pandemic, 1.65 (IQR 1.53-1.70) for 1957 and 1.80 (IQR 1.56-1.85) for 1968. The sample size is not recorded because the estimate pools study-level reproduction numbers rather than individual-level data. No dispersion parameter or offspring distribution is reported in the review."
+},
+{
+  "disease": "Influenza",
+  "pathogen": "Influenza-A-H2N2",
+  "epi_name": "basic reproduction number",
+  "probability_distribution": {
+    "prob_distribution": null,
+    "parameters": { },
+    "offset": 0
+  },
+  "summary_statistics": {
+    "median": 1.65,
+    "quantile_values": [1.53, 1.70],
+    "quantile_names": ["25", "75"]
+  },
+  "citation": {
+    "author": [
+      {
+        "given": "Matthew",
+        "family": "Biggerstaff"
+      },
+      {
+        "given": "Simon",
+        "family": "Cauchemez"
+      },
+      {
+        "given": "Carrie",
+        "family": "Reed"
+      },
+      {
+        "given": "Manoj",
+        "family": "Gambhir"
+      },
+      {
+        "given": "Lyn",
+        "family": "Finelli"
+      }
+    ],
+    "title": "Estimates of the reproduction number for seasonal, pandemic, and zoonotic influenza: a systematic review of the literature",
+    "journal": "BMC Infectious Diseases",
+    "year": 2014,
+    "pmid": 25186370,
+    "doi": "10.1186/1471-2334-14-480"
+  },
+  "metadata": {
+    "units": "No units",
+    "sample_size": null,
+    "region": "Mixed",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": null
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "Median reproduction number for the 1957 influenza A/H2N2 pandemic, pooled across 7 reproduction number values reported in 6 studies (published 2004-2010) identified by a systematic review of PubMed from 1950 to 16 January 2013 (English language articles only). The interquartile range (1.53-1.70) is stored as the 25th and 75th quantiles. All included estimates are from community settings during the second wave, in the Netherlands, the United Kingdom and the United States. Six of the seven values are basic reproduction numbers and one is an effective reproduction number; the review combines both types when reporting medians, so this value is not a pure basic reproduction number. The median and interquartile range are identical in the abstract, the Results and the Table 2 caption. For comparison, the review reported median reproduction numbers of 1.80 (IQR 1.47-2.27) for the 1918 A/H1N1 pandemic, 1.80 (IQR 1.56-1.85) for the 1968 A/H3N2 pandemic, 1.46 (IQR 1.30-1.70) for the 2009 A(H1N1)pdm09 pandemic and 1.27 (IQR 1.19-1.37) for seasonal influenza. The sample size is not recorded because the estimate pools study-level reproduction numbers rather than individual-level data. No dispersion parameter or offspring distribution is reported in the review."
+},
+{
+  "disease": "Influenza",
+  "pathogen": "Influenza-A-H3N2",
+  "epi_name": "basic reproduction number",
+  "probability_distribution": {
+    "prob_distribution": null,
+    "parameters": { },
+    "offset": 0
+  },
+  "summary_statistics": {
+    "median": 1.80,
+    "quantile_values": [1.56, 1.85],
+    "quantile_names": ["25", "75"]
+  },
+  "citation": {
+    "author": [
+      {
+        "given": "Matthew",
+        "family": "Biggerstaff"
+      },
+      {
+        "given": "Simon",
+        "family": "Cauchemez"
+      },
+      {
+        "given": "Carrie",
+        "family": "Reed"
+      },
+      {
+        "given": "Manoj",
+        "family": "Gambhir"
+      },
+      {
+        "given": "Lyn",
+        "family": "Finelli"
+      }
+    ],
+    "title": "Estimates of the reproduction number for seasonal, pandemic, and zoonotic influenza: a systematic review of the literature",
+    "journal": "BMC Infectious Diseases",
+    "year": 2014,
+    "pmid": 25186370,
+    "doi": "10.1186/1471-2334-14-480"
+  },
+  "metadata": {
+    "units": "No units",
+    "sample_size": null,
+    "region": "Mixed",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": null
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "Median reproduction number for the 1968 influenza A/H3N2 pandemic, pooled across 7 reproduction number values reported in 4 studies (published 1986-2010) identified by a systematic review of PubMed from 1950 to 16 January 2013 (English language articles only). The interquartile range (1.56-1.85) is stored as the 25th and 75th quantiles. The median covers community settings across all waves, with estimates from Hong Kong, the United Kingdom and one multi-country study; four values are from the first wave and three from the second. Three of the seven values are basic reproduction numbers and four are effective reproduction numbers; the review combines both types when reporting medians, so this value is not a pure basic reproduction number. Wave-specific medians were 1.56 for the first wave and 1.68 for the second, and the median of two confined-setting estimates was 1.39; no interquartile ranges are reported for these. The median and interquartile range are identical in the abstract, the Results and the Table 3 caption. The sample size is not recorded because the estimate pools study-level reproduction numbers rather than individual-level data. No dispersion parameter or offspring distribution is reported in the review."
+},
+{
   "disease": "Marburg Virus Disease",
   "pathogen": "Marburg Virus",
   "epi_name": "incubation period",

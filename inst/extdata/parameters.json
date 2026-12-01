@@ -1966,6 +1966,255 @@
   "notes": "The parameters of the weibull are stated without reporting the uncertainty around them. The parameter estimates and sample size is reported in the supplementary appendix."
 },
 {
+  "disease": "Influenza",
+  "pathogen": "Influenza-A H5N1",
+  "epi_name": "offspring distribution",
+  "probability_distribution": {
+    "prob_distribution": "nbinom",
+    "parameters": {
+      "mean": 0.046,
+      "mean_ci_limits": [0.020, 0.090],
+      "mean_ci": 95,
+      "dispersion": 0.342,
+      "dispersion_ci_limits": [0.0195, 2.81],
+      "dispersion_ci": 95
+    },
+    "offset": 0
+  },
+  "summary_statistics": { },
+  "citation": {
+    "author": [
+      {
+        "given": "Jack",
+        "family": "Ward"
+      },
+      {
+        "given": "Joshua W.",
+        "family": "Lambert"
+      },
+      {
+        "given": "Timothy W.",
+        "family": "Russell"
+      },
+      {
+        "given": "James M.",
+        "family": "Azam"
+      },
+      {
+        "given": "Adam J.",
+        "family": "Kucharski"
+      },
+      {
+        "given": "Sebastian",
+        "family": "Funk"
+      },
+      {
+        "given": "Billy J.",
+        "family": "Quilty"
+      },
+      {
+        "given": "Oswaldo",
+        "family": "Gressani"
+      },
+      {
+        "given": "Niel",
+        "family": "Hens"
+      },
+      {
+        "given": "W. John",
+        "family": "Edmunds"
+      }
+    ],
+    "title": "Estimates of epidemiological parameters for H5N1 influenza in humans: a rapid review",
+    "journal": "BMC Infectious Diseases",
+    "year": 2025,
+    "pmid": 41462448,
+    "doi": "10.1186/s12879-025-11933-z"
+  },
+  "metadata": {
+    "units": "No units",
+    "sample_size": 70,
+    "region": "USA",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": "bayesian"
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "Scenario 1. The basic reproduction number (mean) and dispersion parameter (k) were estimated jointly by fitting a single-type branching process model to the distribution of observed cluster sizes using the epichains R package. Estimates are posterior medians with 95% credible intervals. Data are the 70 human cases of clade 2.3.4.4b H5N1 reported by the US CDC during the 2024-2025 outbreak. Scenario 1 assumes 67 independent spillover cases and three clusters of two cases: the Missouri case of unknown exposure and the two Californian cases of unknown exposure, each with a hypothetical undetected source case; cases with unknown exposure are assumed to have been infected by an undetected case of H5N1 rather than by direct zoonotic spillover. Scenario 2, stored as a separate entry, gave R0 = 0.050 (95% CrI 0.023-0.097) and k = 0.431 (95% CrI 0.0357-2.7). The dispersion estimate implies that 4.0% of cases are responsible for 96.0% of secondary transmissions. The sample size is the 70 human cases reported in the US outbreak; the fitted cluster size distribution additionally includes hypothetical undetected source cases. The authors note that classification of the exposure source is incomplete for some cases, that cases of unknown exposure may represent either direct zoonotic spillover or the tail end of undetected transmission chains, and that under-ascertainment of mild or asymptomatic cases may bias the estimates."
+},
+{
+  "disease": "Influenza",
+  "pathogen": "Influenza-A H5N1",
+  "epi_name": "offspring distribution",
+  "probability_distribution": {
+    "prob_distribution": "nbinom",
+    "parameters": {
+      "mean": 0.050,
+      "mean_ci_limits": [0.023, 0.097],
+      "mean_ci": 95,
+      "dispersion": 0.431,
+      "dispersion_ci_limits": [0.0357, 2.7],
+      "dispersion_ci": 95
+    },
+    "offset": 0
+  },
+  "summary_statistics": { },
+  "citation": {
+    "author": [
+      {
+        "given": "Jack",
+        "family": "Ward"
+      },
+      {
+        "given": "Joshua W.",
+        "family": "Lambert"
+      },
+      {
+        "given": "Timothy W.",
+        "family": "Russell"
+      },
+      {
+        "given": "James M.",
+        "family": "Azam"
+      },
+      {
+        "given": "Adam J.",
+        "family": "Kucharski"
+      },
+      {
+        "given": "Sebastian",
+        "family": "Funk"
+      },
+      {
+        "given": "Billy J.",
+        "family": "Quilty"
+      },
+      {
+        "given": "Oswaldo",
+        "family": "Gressani"
+      },
+      {
+        "given": "Niel",
+        "family": "Hens"
+      },
+      {
+        "given": "W. John",
+        "family": "Edmunds"
+      }
+    ],
+    "title": "Estimates of epidemiological parameters for H5N1 influenza in humans: a rapid review",
+    "journal": "BMC Infectious Diseases",
+    "year": 2025,
+    "pmid": 41462448,
+    "doi": "10.1186/s12879-025-11933-z"
+  },
+  "metadata": {
+    "units": "No units",
+    "sample_size": 70,
+    "region": "USA",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": "bayesian"
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "Scenario 2. The basic reproduction number (mean) and dispersion parameter (k) were estimated jointly by fitting a single-type branching process model to the distribution of observed cluster sizes using the epichains R package. Estimates are posterior medians with 95% credible intervals. Data are the human cases of clade 2.3.4.4b H5N1 reported by the US CDC during the 2024-2025 outbreak. Scenario 2 assumes 67 independent spillover cases, one cluster of 3 (the Missouri case of unknown exposure, their probable household contact, and a hypothetical undetected source case) and two clusters of two (both Californian cases of unknown exposure, each with a hypothetical undetected source case); cases with unknown exposure are assumed to have been infected by an undetected case of H5N1 rather than by direct zoonotic spillover. Scenario 1, stored as a separate entry, gave R0 = 0.046 (95% CrI 0.020-0.090) and k = 0.342 (95% CrI 0.0195-2.81). The dispersion estimate implies that 4.5% of cases are responsible for 95.5% of secondary transmissions. The sample size is the 70 human cases reported in the US outbreak; the fitted cluster size distribution additionally includes the probable household contact of the Missouri case and hypothetical undetected source cases. The study does not state whether this probable household contact is counted among the 70 reported cases. The authors note that classification of the exposure source is incomplete for some cases, that cases of unknown exposure may represent either direct zoonotic spillover or the tail end of undetected transmission chains, and that under-ascertainment of mild or asymptomatic cases may bias the estimates."
+},
+{
+  "disease": "Influenza",
+  "pathogen": "Influenza-A H7N7",
+  "epi_name": "offspring distribution",
+  "probability_distribution": {
+    "prob_distribution": "nbinom",
+    "parameters": {
+      "mean": 0.0445,
+      "mean_ci_limits": [0.0137, 0.1260],
+      "mean_ci": 95,
+      "dispersion": 0.269,
+      "dispersion_ci_limits": [0.0122, 2.43],
+      "dispersion_ci": 95
+    },
+    "offset": 0
+  },
+  "summary_statistics": { },
+  "citation": {
+    "author": [
+      {
+        "given": "Jack",
+        "family": "Ward"
+      },
+      {
+        "given": "Joshua W.",
+        "family": "Lambert"
+      },
+      {
+        "given": "Timothy W.",
+        "family": "Russell"
+      },
+      {
+        "given": "James M.",
+        "family": "Azam"
+      },
+      {
+        "given": "Adam J.",
+        "family": "Kucharski"
+      },
+      {
+        "given": "Sebastian",
+        "family": "Funk"
+      },
+      {
+        "given": "Billy J.",
+        "family": "Quilty"
+      },
+      {
+        "given": "Oswaldo",
+        "family": "Gressani"
+      },
+      {
+        "given": "Niel",
+        "family": "Hens"
+      },
+      {
+        "given": "W. John",
+        "family": "Edmunds"
+      }
+    ],
+    "title": "Estimates of epidemiological parameters for H5N1 influenza in humans: a rapid review",
+    "journal": "BMC Infectious Diseases",
+    "year": 2025,
+    "pmid": 41462448,
+    "doi": "10.1186/s12879-025-11933-z"
+  },
+  "metadata": {
+    "units": "No units",
+    "sample_size": 89,
+    "region": "Netherlands",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": "bayesian"
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "The basic reproduction number (mean) and dispersion parameter (k) were estimated jointly by fitting a single-type branching process model to the distribution of observed cluster sizes using the epichains R package, the same method the study applied to H5N1. Estimates are posterior medians with 95% credible intervals and include confirmed cases only. Data are the 89 confirmed human cases of the 2003 avian influenza A(H7N7) outbreak in the Netherlands, assumed to comprise 84 independent spillover cases, one cluster of 3 (one spillover case and two household members) and one cluster of 2 (one spillover case and one household member). 86 (97%) cases were exposed via infected poultry and 3 (3%) were household contacts of confirmed cases with no known exposure to infected poultry. The dispersion estimate implies that 3.9% of cases were responsible for 96.1% of all secondary transmissions. The authors note that the basic reproduction number may be higher than estimated, because 33 of 56 (58.9%) household contacts of PCR-positive poultry workers had detectable antibodies against H7, suggesting household transmission was undercounted. This outbreak is included in the study as an epidemiological comparator for the 2024-2025 US H5N1 outbreak because of the similar high proportion of cases presenting with conjunctivitis."
+},
+{
   "disease": "Marburg Virus Disease",
   "pathogen": "Marburg Virus",
   "epi_name": "incubation period",

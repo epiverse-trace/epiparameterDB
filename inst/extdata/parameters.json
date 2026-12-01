@@ -2395,6 +2395,342 @@
   "notes": "Median reproduction number for the 1968 influenza A/H3N2 pandemic, pooled across 7 reproduction number values reported in 4 studies (published 1986-2010) identified by a systematic review of PubMed from 1950 to 16 January 2013 (English language articles only). The interquartile range (1.56-1.85) is stored as the 25th and 75th quantiles. The median covers community settings across all waves, with estimates from Hong Kong, the United Kingdom and one multi-country study; four values are from the first wave and three from the second. Three of the seven values are basic reproduction numbers and four are effective reproduction numbers; the review combines both types when reporting medians, so this value is not a pure basic reproduction number. Wave-specific medians were 1.56 for the first wave and 1.68 for the second, and the median of two confined-setting estimates was 1.39; no interquartile ranges are reported for these. The median and interquartile range are identical in the abstract, the Results and the Table 3 caption. The sample size is not recorded because the estimate pools study-level reproduction numbers rather than individual-level data. No dispersion parameter or offspring distribution is reported in the review."
 },
 {
+  "disease": "Influenza",
+  "pathogen": "Influenza-A-H7N9",
+  "epi_name": "basic reproduction number",
+  "probability_distribution": {
+    "prob_distribution": null,
+    "parameters": { },
+    "offset": 0
+  },
+  "summary_statistics": {
+    "mean": 0.32,
+    "mean_ci_limits": [0.06, 0.6],
+    "mean_ci": 95
+  },
+  "citation": {
+    "author": [
+      {
+        "given": "Adam J.",
+        "family": "Kucharski"
+      },
+      {
+        "given": "Harriet L.",
+        "family": "Mills"
+      },
+      {
+        "given": "Christl A.",
+        "family": "Donnelly"
+      },
+      {
+        "given": "Steven",
+        "family": "Riley"
+      }
+    ],
+    "title": "Transmission Potential of Influenza A(H7N9) Virus, China, 2013-2014",
+    "journal": "Emerging Infectious Diseases",
+    "year": 2015,
+    "pmid": 25897624,
+    "doi": "10.3201/eid2105.141137"
+  },
+  "metadata": {
+    "units": "No units",
+    "sample_size": 29,
+    "region": "Shanghai, China",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": "bayesian"
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "Basic reproduction number for human-to-human transmission of influenza A(H7N9) in Shanghai province during the first wave (February-April 2013). Estimated with a Bayesian statistical model of infection spillover fitted to symptom onset data, which separates infections acquired from poultry exposure from human-to-human transmission. The interval is a 95% credible interval; the study does not state whether the point estimate is a posterior mean or median. A serial interval of 7 days was assumed because the case data were insufficient to jointly infer the serial interval and transmissibility (sensitivity range 3-9 days). Of the 29 cases in this outbreak, 11.0 (95% CrI 2.3-14.8) were estimated to be due to human-to-human transmission. The study analysed the six largest provincial outbreaks (429 cases reported 19 February 2013 to 22 April 2014) and reported a separate reproduction number for each province and wave; the other five are stored as separate entries from the same study. No dispersion parameter was estimated: the authors state that they did not incorporate individual-level variability in transmission or potential superspreading events."
+},
+{
+  "disease": "Influenza",
+  "pathogen": "Influenza-A-H7N9",
+  "epi_name": "basic reproduction number",
+  "probability_distribution": {
+    "prob_distribution": null,
+    "parameters": { },
+    "offset": 0
+  },
+  "summary_statistics": {
+    "mean": 0.24,
+    "mean_ci_limits": [0.03, 0.69],
+    "mean_ci": 95
+  },
+  "citation": {
+    "author": [
+      {
+        "given": "Adam J.",
+        "family": "Kucharski"
+      },
+      {
+        "given": "Harriet L.",
+        "family": "Mills"
+      },
+      {
+        "given": "Christl A.",
+        "family": "Donnelly"
+      },
+      {
+        "given": "Steven",
+        "family": "Riley"
+      }
+    ],
+    "title": "Transmission Potential of Influenza A(H7N9) Virus, China, 2013-2014",
+    "journal": "Emerging Infectious Diseases",
+    "year": 2015,
+    "pmid": 25897624,
+    "doi": "10.3201/eid2105.141137"
+  },
+  "metadata": {
+    "units": "No units",
+    "sample_size": 23,
+    "region": "Jiangsu, China",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": "bayesian"
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "Basic reproduction number for human-to-human transmission of influenza A(H7N9) in Jiangsu province during the first wave (February-April 2013). Estimated with a Bayesian statistical model of infection spillover fitted to symptom onset data, which separates infections acquired from poultry exposure from human-to-human transmission. The interval is a 95% credible interval; the study does not state whether the point estimate is a posterior mean or median. A serial interval of 7 days was assumed because the case data were insufficient to jointly infer the serial interval and transmissibility (sensitivity range 3-9 days). Of the 23 cases in this outbreak, 6.7 (95% CrI 2.0-12.2) were estimated to be due to human-to-human transmission. The study analysed the six largest provincial outbreaks (429 cases reported 19 February 2013 to 22 April 2014) and reported a separate reproduction number for each province and wave; the other five are stored as separate entries from the same study. No dispersion parameter was estimated: the authors state that they did not incorporate individual-level variability in transmission or potential superspreading events."
+},
+{
+  "disease": "Influenza",
+  "pathogen": "Influenza-A-H7N9",
+  "epi_name": "basic reproduction number",
+  "probability_distribution": {
+    "prob_distribution": null,
+    "parameters": { },
+    "offset": 0
+  },
+  "summary_statistics": {
+    "mean": 0.13,
+    "mean_ci_limits": [0.01, 0.41],
+    "mean_ci": 95
+  },
+  "citation": {
+    "author": [
+      {
+        "given": "Adam J.",
+        "family": "Kucharski"
+      },
+      {
+        "given": "Harriet L.",
+        "family": "Mills"
+      },
+      {
+        "given": "Christl A.",
+        "family": "Donnelly"
+      },
+      {
+        "given": "Steven",
+        "family": "Riley"
+      }
+    ],
+    "title": "Transmission Potential of Influenza A(H7N9) Virus, China, 2013-2014",
+    "journal": "Emerging Infectious Diseases",
+    "year": 2015,
+    "pmid": 25897624,
+    "doi": "10.3201/eid2105.141137"
+  },
+  "metadata": {
+    "units": "No units",
+    "sample_size": 26,
+    "region": "Jiangsu, China",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": "bayesian"
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "Basic reproduction number for human-to-human transmission of influenza A(H7N9) in Jiangsu province during the second wave (October 2013-April 2014). Estimated with a Bayesian statistical model of infection spillover fitted to symptom onset data, which separates infections acquired from poultry exposure from human-to-human transmission. The interval is a 95% credible interval; the study does not state whether the point estimate is a posterior mean or median. A serial interval of 7 days was assumed because the case data were insufficient to jointly infer the serial interval and transmissibility (sensitivity range 3-9 days). Of the 26 cases in this outbreak, 2.9 (95% CrI 0.1-8.7) were estimated to be due to human-to-human transmission. The study analysed the six largest provincial outbreaks (429 cases reported 19 February 2013 to 22 April 2014) and reported a separate reproduction number for each province and wave; the other five are stored as separate entries from the same study. No dispersion parameter was estimated: the authors state that they did not incorporate individual-level variability in transmission or potential superspreading events."
+},
+{
+  "disease": "Influenza",
+  "pathogen": "Influenza-A-H7N9",
+  "epi_name": "basic reproduction number",
+  "probability_distribution": {
+    "prob_distribution": null,
+    "parameters": { },
+    "offset": 0
+  },
+  "summary_statistics": {
+    "mean": 0.06,
+    "mean_ci_limits": [0.0, 0.25],
+    "mean_ci": 95
+  },
+  "citation": {
+    "author": [
+      {
+        "given": "Adam J.",
+        "family": "Kucharski"
+      },
+      {
+        "given": "Harriet L.",
+        "family": "Mills"
+      },
+      {
+        "given": "Christl A.",
+        "family": "Donnelly"
+      },
+      {
+        "given": "Steven",
+        "family": "Riley"
+      }
+    ],
+    "title": "Transmission Potential of Influenza A(H7N9) Virus, China, 2013-2014",
+    "journal": "Emerging Infectious Diseases",
+    "year": 2015,
+    "pmid": 25897624,
+    "doi": "10.3201/eid2105.141137"
+  },
+  "metadata": {
+    "units": "No units",
+    "sample_size": 46,
+    "region": "Zhejiang, China",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": "bayesian"
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "Basic reproduction number for human-to-human transmission of influenza A(H7N9) in Zhejiang province during the first wave (February-April 2013). Estimated with a Bayesian statistical model of infection spillover fitted to symptom onset data, which separates infections acquired from poultry exposure from human-to-human transmission. The interval is a 95% credible interval; the study does not state whether the point estimate is a posterior mean or median. A serial interval of 7 days was assumed because the case data were insufficient to jointly infer the serial interval and transmissibility (sensitivity range 3-9 days). Of the 46 cases in this outbreak, 3.8 (95% CrI 0.8-12.4) were estimated to be due to human-to-human transmission. The study analysed the six largest provincial outbreaks (429 cases reported 19 February 2013 to 22 April 2014) and reported a separate reproduction number for each province and wave; the other five are stored as separate entries from the same study. No dispersion parameter was estimated: the authors state that they did not incorporate individual-level variability in transmission or potential superspreading events."
+},
+{
+  "disease": "Influenza",
+  "pathogen": "Influenza-A-H7N9",
+  "epi_name": "basic reproduction number",
+  "probability_distribution": {
+    "prob_distribution": null,
+    "parameters": { },
+    "offset": 0
+  },
+  "summary_statistics": {
+    "mean": 0.35,
+    "mean_ci_limits": [0.15, 0.65],
+    "mean_ci": 95
+  },
+  "citation": {
+    "author": [
+      {
+        "given": "Adam J.",
+        "family": "Kucharski"
+      },
+      {
+        "given": "Harriet L.",
+        "family": "Mills"
+      },
+      {
+        "given": "Christl A.",
+        "family": "Donnelly"
+      },
+      {
+        "given": "Steven",
+        "family": "Riley"
+      }
+    ],
+    "title": "Transmission Potential of Influenza A(H7N9) Virus, China, 2013-2014",
+    "journal": "Emerging Infectious Diseases",
+    "year": 2015,
+    "pmid": 25897624,
+    "doi": "10.3201/eid2105.141137"
+  },
+  "metadata": {
+    "units": "No units",
+    "sample_size": 92,
+    "region": "Zhejiang, China",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": "bayesian"
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "Basic reproduction number for human-to-human transmission of influenza A(H7N9) in Zhejiang province during the second wave (October 2013-April 2014). Estimated with a Bayesian statistical model of infection spillover fitted to symptom onset data, which separates infections acquired from poultry exposure from human-to-human transmission. The interval is a 95% credible interval; the study does not state whether the point estimate is a posterior mean or median. A serial interval of 7 days was assumed because the case data were insufficient to jointly infer the serial interval and transmissibility (sensitivity range 3-9 days). Of the 92 cases in this outbreak, 32.5 (95% CrI 17.3-48.9) were estimated to be due to human-to-human transmission. The study analysed the six largest provincial outbreaks (429 cases reported 19 February 2013 to 22 April 2014) and reported a separate reproduction number for each province and wave; the other five are stored as separate entries from the same study. No dispersion parameter was estimated: the authors state that they did not incorporate individual-level variability in transmission or potential superspreading events."
+},
+{
+  "disease": "Influenza",
+  "pathogen": "Influenza-A-H7N9",
+  "epi_name": "basic reproduction number",
+  "probability_distribution": {
+    "prob_distribution": null,
+    "parameters": { },
+    "offset": 0
+  },
+  "summary_statistics": {
+    "mean": 0.16,
+    "mean_ci_limits": [0.01, 0.54],
+    "mean_ci": 95
+  },
+  "citation": {
+    "author": [
+      {
+        "given": "Adam J.",
+        "family": "Kucharski"
+      },
+      {
+        "given": "Harriet L.",
+        "family": "Mills"
+      },
+      {
+        "given": "Christl A.",
+        "family": "Donnelly"
+      },
+      {
+        "given": "Steven",
+        "family": "Riley"
+      }
+    ],
+    "title": "Transmission Potential of Influenza A(H7N9) Virus, China, 2013-2014",
+    "journal": "Emerging Infectious Diseases",
+    "year": 2015,
+    "pmid": 25897624,
+    "doi": "10.3201/eid2105.141137"
+  },
+  "metadata": {
+    "units": "No units",
+    "sample_size": 103,
+    "region": "Guangdong, China",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": "bayesian"
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "Basic reproduction number for human-to-human transmission of influenza A(H7N9) in Guangdong province during the second wave (October 2013-April 2014). Estimated with a Bayesian statistical model of infection spillover fitted to symptom onset data, which separates infections acquired from poultry exposure from human-to-human transmission. The interval is a 95% credible interval; the study does not state whether the point estimate is a posterior mean or median. A serial interval of 7 days was assumed because the case data were insufficient to jointly infer the serial interval and transmissibility (sensitivity range 3-9 days). Of the 103 cases in this outbreak, 16.7 (95% CrI 1.0-48.6) were estimated to be due to human-to-human transmission. The study analysed the six largest provincial outbreaks (429 cases reported 19 February 2013 to 22 April 2014) and reported a separate reproduction number for each province and wave; the other five are stored as separate entries from the same study. No dispersion parameter was estimated: the authors state that they did not incorporate individual-level variability in transmission or potential superspreading events."
+},
+{
   "disease": "Marburg Virus Disease",
   "pathogen": "Marburg Virus",
   "epi_name": "incubation period",

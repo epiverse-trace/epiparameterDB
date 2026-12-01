@@ -10850,6 +10850,77 @@
   "notes": "Estimates are for wave 4 (5 March - 12 April 2021) in Nagano Prefecture, when the Alpha variant (B.1.1.7) was dominant; variant was not confirmed by sequencing of individual cases. The mean (R) and dispersion (k) were estimated jointly by fitting a negative binomial likelihood to offspring counts from contact tracing data (zero-included data, with infectors reported within 9 days of the end of the study period excluded to account for right censoring; main analysis). The mean is the effective reproduction number under active contact tracing and quarantine, not the basic reproduction number. The confidence level of the interval for the mean is not stated in the paper and is assumed to be 95%, as stated for the dispersion parameter. Sensitivity analyses using zero-truncated data gave R = 0.89 (0.74-1.06), k = 0.55 (0.40-0.79), and with censoring-adjusted likelihood R = 0.99 (0.81-1.17), k = 0.58 (0.43-0.84). 572 of 1083 reported cases across waves 2 and 4 had infector information; the number of primary cases in wave 4 is not stated."
 },
 {
+  "disease": "COVID-19",
+  "pathogen": "SARS-CoV-2 Delta",
+  "epi_name": "offspring distribution",
+  "probability_distribution": {
+    "prob_distribution": "nbinom",
+    "parameters": {
+      "mean": 0.99,
+      "mean_ci_limits": [0.79, 1.25],
+      "mean_ci": 95,
+      "dispersion": 0.23,
+      "dispersion_ci_limits": [0.18, 0.30],
+      "dispersion_ci": 95
+    },
+    "offset": 0
+  },
+  "summary_statistics": { },
+  "citation": {
+    "author": [
+      {
+        "given": "Hari",
+        "family": "Hwang"
+      },
+      {
+        "given": "Jun-Sik",
+        "family": "Lim"
+      },
+      {
+        "given": "Sun-Ah",
+        "family": "Song"
+      },
+      {
+        "given": "Chiara",
+        "family": "Achangwa"
+      },
+      {
+        "given": "Woobeom",
+        "family": "Sim"
+      },
+      {
+        "given": "Giho",
+        "family": "Kim"
+      },
+      {
+        "given": "Sukhyun",
+        "family": "Ryu"
+      }
+    ],
+    "title": "Transmission Dynamics of the Delta Variant of SARS-CoV-2 Infections in South Korea",
+    "journal": "The Journal of Infectious Diseases",
+    "year": 2022,
+    "pmid": 34865022,
+    "doi": "10.1093/infdis/jiab586"
+  },
+  "metadata": {
+    "units": "No units",
+    "sample_size": null,
+    "region": "Daejeon, South Korea",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": "bayesian"
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "The reproduction number (mean) and dispersion parameter (k) were estimated by fitting a negative binomial distribution to the observed offspring distribution from contact tracing of 405 local Delta variant cases (6 clusters and 7 sporadic cases) in Daejeon, South Korea, 22 June - 31 July 2021. Parameters were estimated by Markov chain Monte Carlo using rstan (4 chains, 15,000 posterior samples after 5,000 burn-in); the paper reports the intervals as 95% confidence intervals. The mean is the reproduction number under the control measures in place (contact tracing and social distancing), not the basic reproduction number. Delta was identified with a PCR kit detecting the L452R, E484Q and P681R mutations. 15% (95% CI 13%-18%) of cases seeded 80% of local transmission. The number of infectors in the offspring distribution, and whether infectors with zero secondary cases were included, are not stated."
+},
+{
   "disease": "Mpox",
   "pathogen": "Monkeypox Virus",
   "epi_name": "serial interval",

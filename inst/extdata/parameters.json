@@ -10744,6 +10744,57 @@
   "notes": "Systematic review"
 },
 {
+  "disease": "COVID-19",
+  "pathogen": "SARS-CoV-2",
+  "epi_name": "offspring distribution",
+  "probability_distribution": {
+    "prob_distribution": "nbinom",
+    "parameters": {
+      "mean": 2.2,
+      "mean_ci_limits": [1.4, 3.8],
+      "mean_ci": 90,
+      "dispersion": 0.54,
+      "dispersion_ci_limits": [0.014, 6.95],
+      "dispersion_ci": 90
+    },
+    "offset": 0
+  },
+  "summary_statistics": { },
+  "citation": {
+    "author": [
+      {
+        "given": "Julien",
+        "family": "Riou"
+      },
+      {
+        "given": "Christian L.",
+        "family": "Althaus"
+      }
+    ],
+    "title": "Pattern of early human-to-human transmission of Wuhan 2019 novel coronavirus (2019-nCoV), December 2019 to January 2020",
+    "journal": "Eurosurveillance",
+    "year": 2020,
+    "pmid": 32019669,
+    "doi": "10.2807/1560-7917.ES.2020.25.4.2000058"
+  },
+  "metadata": {
+    "units": "No units",
+    "sample_size": null,
+    "region": "Wuhan, China",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": "bayesian"
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "Basic reproduction number (mean) and dispersion parameter (k) estimated jointly by simulating stochastic outbreaks from a negative binomial branching process and accepting simulations consistent with an epidemic size of 1,000-9,700 cumulative infections in Wuhan by 18 January 2020 (Imai et al.), an approach related to approximate Bayesian computation with uniform priors. Point estimates are medians and intervals are 90% high density intervals. The generation time (gamma, mean 7-14 days), number of index cases (1-50) and date of zoonotic introduction (20 November - 4 December 2019) were treated as uncertain nuisance parameters. A correction (Euro Surveill. 2020;25(7):20200220c) amended the generation time and dispersion parameter ranges in the simulation parameter table but not the reported estimates."
+},
+{
   "disease": "Mpox",
   "pathogen": "Monkeypox Virus",
   "epi_name": "serial interval",

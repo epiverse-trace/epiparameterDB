@@ -8498,6 +8498,57 @@
   "notes": "No additional notes"
 },
 {
+  "disease": "MERS",
+  "pathogen": "MERS-CoV",
+  "epi_name": "offspring distribution",
+  "probability_distribution": {
+    "prob_distribution": "nbinom",
+    "parameters": {
+      "mean": 0.47,
+      "mean_ci_limits": [0.29, 0.80],
+      "mean_ci": 95,
+      "dispersion": 0.26,
+      "dispersion_ci_limits": [0.09, 1.24],
+      "dispersion_ci": 95
+    },
+    "offset": 0
+  },
+  "summary_statistics": { },
+  "citation": {
+    "author": [
+      {
+        "given": "Adam J.",
+        "family": "Kucharski"
+      },
+      {
+        "given": "Christian L.",
+        "family": "Althaus"
+      }
+    ],
+    "title": "The role of superspreading in Middle East respiratory syndrome coronavirus (MERS-CoV) transmission",
+    "journal": "Eurosurveillance",
+    "year": 2015,
+    "pmid": 26132768,
+    "doi": "10.2807/1560-7917.ES2015.20.25.21167"
+  },
+  "metadata": {
+    "units": "No units",
+    "sample_size": null,
+    "region": "Middle East",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": "mle"
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "The basic reproduction number (mean) and dispersion parameter (k) were jointly estimated by maximum likelihood from the distribution of MERS cluster sizes reported up to 31 August 2013 (Poletto et al.), using a branching process with a negative binomial offspring distribution. Cases with known epidemiological links were classified as a cluster and single index cases (assumed to be infected from the animal reservoir) as clusters of size one, so the estimates describe human-to-human transmission. The most pessimistic scenario was used, including the probable cases of the April 2012 Jordan outbreak. The 90% CI for k is 0.11-0.87. The maximum likelihood estimate of R0 is independent of k. Using cluster data up to 8 August 2013 (Cauchemez et al.) and 21 June 2013 (Breban et al.) gave k = 0.61 (95% CI 0.16-Inf) and k = 2.94 (95% CI 0.23-Inf), respectively. The probability that a single index case generates a cluster of 150 or more cases (as observed in South Korea in 2015) is 0.04%."
+},
+{
   "disease": "COVID-19",
   "pathogen": "SARS-CoV-2",
   "epi_name": "incubation period",

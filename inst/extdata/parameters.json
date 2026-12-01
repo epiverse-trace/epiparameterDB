@@ -10795,6 +10795,61 @@
   "notes": "Basic reproduction number (mean) and dispersion parameter (k) estimated jointly by simulating stochastic outbreaks from a negative binomial branching process and accepting simulations consistent with an epidemic size of 1,000-9,700 cumulative infections in Wuhan by 18 January 2020 (Imai et al.), an approach related to approximate Bayesian computation with uniform priors. Point estimates are medians and intervals are 90% high density intervals. The generation time (gamma, mean 7-14 days), number of index cases (1-50) and date of zoonotic introduction (20 November - 4 December 2019) were treated as uncertain nuisance parameters. A correction (Euro Surveill. 2020;25(7):20200220c) amended the generation time and dispersion parameter ranges in the simulation parameter table but not the reported estimates."
 },
 {
+  "disease": "COVID-19",
+  "pathogen": "SARS-CoV-2 Alpha",
+  "epi_name": "offspring distribution",
+  "probability_distribution": {
+    "prob_distribution": "nbinom",
+    "parameters": {
+      "mean": 0.64,
+      "mean_ci_limits": [0.52, 0.76],
+      "mean_ci": 95,
+      "dispersion": 0.32,
+      "dispersion_ci_limits": [0.24, 0.43],
+      "dispersion_ci": 95
+    },
+    "offset": 0
+  },
+  "summary_statistics": { },
+  "citation": {
+    "author": [
+      {
+        "given": "Takeshi",
+        "family": "Miyama"
+      },
+      {
+        "given": "Sung-mok",
+        "family": "Jung"
+      },
+      {
+        "given": "Hiroshi",
+        "family": "Nishiura"
+      }
+    ],
+    "title": "Decrease in overdispersed secondary transmission of COVID-19 over time in Japan",
+    "journal": "Epidemiology and Infection",
+    "year": 2022,
+    "pmid": 36377373,
+    "doi": "10.1017/S0950268822001789"
+  },
+  "metadata": {
+    "units": "No units",
+    "sample_size": null,
+    "region": "Nagano, Japan",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": "mle"
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "Estimates are for wave 4 (5 March - 12 April 2021) in Nagano Prefecture, when the Alpha variant (B.1.1.7) was dominant; variant was not confirmed by sequencing of individual cases. The mean (R) and dispersion (k) were estimated jointly by fitting a negative binomial likelihood to offspring counts from contact tracing data (zero-included data, with infectors reported within 9 days of the end of the study period excluded to account for right censoring; main analysis). The mean is the effective reproduction number under active contact tracing and quarantine, not the basic reproduction number. The confidence level of the interval for the mean is not stated in the paper and is assumed to be 95%, as stated for the dispersion parameter. Sensitivity analyses using zero-truncated data gave R = 0.89 (0.74-1.06), k = 0.55 (0.40-0.79), and with censoring-adjusted likelihood R = 0.99 (0.81-1.17), k = 0.58 (0.43-0.84). 572 of 1083 reported cases across waves 2 and 4 had infector information; the number of primary cases in wave 4 is not stated."
+},
+{
   "disease": "Mpox",
   "pathogen": "Monkeypox Virus",
   "epi_name": "serial interval",

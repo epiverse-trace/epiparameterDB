@@ -11724,6 +11724,78 @@
 },
 {
   "disease": "COVID-19",
+  "pathogen": "SARS-CoV-2",
+  "epi_name": "asymptomatic proportion",
+  "probability_distribution": {
+    "prob_distribution": null,
+    "parameters": { },
+    "offset": 0
+  },
+  "summary_statistics": {
+    "mean": 35.1,
+    "mean_ci_limits": [30.7, 39.9],
+    "mean_ci": 95
+  },
+  "citation": {
+    "author": [
+      {
+        "given": "Pratha",
+        "family": "Sah"
+      },
+      {
+        "given": "Meagan C.",
+        "family": "Fitzpatrick"
+      },
+      {
+        "given": "Charlotte F.",
+        "family": "Zimmer"
+      },
+      {
+        "given": "Elaheh",
+        "family": "Abdollahi"
+      },
+      {
+        "given": "Lyndon",
+        "family": "Juden-Kelly"
+      },
+      {
+        "given": "Seyed M.",
+        "family": "Moghadas"
+      },
+      {
+        "given": "Burton H.",
+        "family": "Singer"
+      },
+      {
+        "given": "Alison P.",
+        "family": "Galvani"
+      }
+    ],
+    "title": "Asymptomatic SARS-CoV-2 infection: A systematic review and meta-analysis",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "year": 2021,
+    "pmid": 34376550,
+    "doi": "10.1073/pnas.2109229118"
+  },
+  "metadata": {
+    "units": "percentage",
+    "sample_size": null,
+    "region": "Global",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": null
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "Random-effects meta-analysis of 390 studies published between January 2020 and April 2021, covering 104,058 laboratory-confirmed cases. Asymptomatic required no symptoms at testing and none through at least 7 days of follow-up; cases developing symptoms afterwards were counted as presymptomatic and studies with shorter follow-up were excluded. Index cases are removed from the denominator, and retaining them gives 27.8% (95% CI 24.3-31.7%). A higher figure of 42.8% had no symptoms at testing alone, which the authors regard as having been misreported as asymptomatic in earlier work. Egger's test was significant (P = 0.04) and restricting to studies with at least 10 infections gives 33.1% (95% CI 28.0-38.5%). The proportion falls with age, from 46.7% in children to 19.7% in those aged 60 and over. This is a pre-vaccination baseline with no variant specified, spanning the ancestral virus and Alpha. Sample size is not recorded because the denominator of the pooled estimate is an unreported subset of the 390 studies. Buitrago-Garcia et al. (2022, doi:10.1371/journal.pmed.1003987) judged heterogeneity too high to pool an overall figure and reported 19% (95% CI 15-25%) from contact and outbreak investigations."
+},
+{
+  "disease": "COVID-19",
   "pathogen": "SARS-CoV-2 Alpha",
   "epi_name": "offspring distribution",
   "probability_distribution": {

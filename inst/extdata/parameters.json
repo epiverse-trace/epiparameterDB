@@ -3191,6 +3191,68 @@
   "notes": "No additional notes"
 },
 {
+  "disease": "SARS",
+  "pathogen": "SARS-CoV-1",
+  "epi_name": "asymptomatic proportion",
+  "probability_distribution": {
+    "prob_distribution": null,
+    "parameters": { },
+    "offset": 0
+  },
+  "summary_statistics": {
+    "mean": 13.3
+  },
+  "citation": {
+    "author": [
+      {
+        "given": "Annelies",
+        "family": "Wilder-Smith"
+      },
+      {
+        "given": "Monica D.",
+        "family": "Teleman"
+      },
+      {
+        "given": "Bee Hoon",
+        "family": "Heng"
+      },
+      {
+        "given": "Arul",
+        "family": "Earnest"
+      },
+      {
+        "given": "Ai Ee",
+        "family": "Ling"
+      },
+      {
+        "given": "Yee Sin",
+        "family": "Leo"
+      }
+    ],
+    "title": "Asymptomatic SARS coronavirus infection among healthcare workers, Singapore",
+    "journal": "Emerging Infectious Diseases",
+    "year": 2005,
+    "pmid": 16022801,
+    "doi": "10.3201/eid1107.041165"
+  },
+  "metadata": {
+    "units": "percentage",
+    "sample_size": 45,
+    "region": "Singapore",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": null
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "Serosurvey of healthcare workers exposed to three index patients at Tan Tock Seng Hospital, Singapore between 1 and 22 March 2003, before infection control measures were in place. Of 105 exposed staff, 98 completed a questionnaire and 80 gave serum, of whom 45 (56%) were seropositive. Among those 45, 37 had pneumonic SARS, 2 had subclinical SARS (fever and respiratory symptoms without radiologic change) and 6 were asymptomatic, giving the 6/45 recorded here, reported as 13% in the text and 13.3% in the table. The paper also reports 7.5%, which is 6/80 and therefore an incidence among all tested exposed staff rather than an asymptomatic proportion. Serology was ELISA with immunofluorescence confirmation on sera drawn 8 to 10 weeks after exposure. No confidence intervals are given, numbers are small, and symptom status rests on a single retrospective telephone questionnaire with no stated recall period and no follow-up. This heavily exposed cohort gives a higher figure than Hong Kong healthcare worker cohorts, cited as 3% and 2.3%, and than a review of 16 serosurveys (Leung et al. 2006, doi:10.1017/S0950268805004826) reporting under 3% seroprevalence in asymptomatic groups; those serosurveys measure infection prevalence among asymptomatic people rather than the proportion of infections that are asymptomatic."
+},
+{
   "disease": "Smallpox",
   "pathogen": "Smallpox-Variola-Major",
   "epi_name": "offspring distribution",

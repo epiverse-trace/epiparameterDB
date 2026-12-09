@@ -3073,6 +3073,76 @@
   "notes": "Median basic reproduction number pooled across 15 historical Marburg virus disease outbreaks, before the implementation of interventions. Each outbreak was fitted with a branching process model (Poisson offspring distribution) using approximate Bayesian computation, with a uniform prior on R0 between 0 and 3. Per-outbreak R0 estimates ranged from 0.5 (95% CI 0.05-1.8) to 1.2 (95% CI 1.0-1.9), e.g. Angola 2004-2005: 1.2 (1.0-1.9), Democratic Republic of the Congo 1998-2000: 0.76 (0.57-0.98), Uganda 2012: 1.1 (0.66-1.9). The pooled reproduction number after interventions was 0.3 (95% CI 0.01-1.3)."
 },
 {
+  "disease": "Marburg Virus Disease",
+  "pathogen": "Marburg Virus",
+  "epi_name": "asymptomatic proportion",
+  "probability_distribution": {
+    "prob_distribution": null,
+    "parameters": { },
+    "offset": 0
+  },
+  "summary_statistics": {
+    "mean": 0
+  },
+  "citation": {
+    "author": [
+      {
+        "given": "Matthias",
+        "family": "Borchert"
+      },
+      {
+        "given": "Sabue",
+        "family": "Mulangu"
+      },
+      {
+        "given": "Robert",
+        "family": "Swanepoel"
+      },
+      {
+        "given": "Modeste Lifenya",
+        "family": "Libande"
+      },
+      {
+        "given": "Antoine",
+        "family": "Tshomba"
+      },
+      {
+        "given": "Amayo",
+        "family": "Kulidri"
+      },
+      {
+        "given": "Jean-Jacques",
+        "family": "Muyembe-Tamfum"
+      },
+      {
+        "given": "Patrick",
+        "family": "Van der Stuyft"
+      }
+    ],
+    "title": "Serosurvey on household contacts of Marburg hemorrhagic fever patients",
+    "journal": "Emerging Infectious Diseases",
+    "year": 2006,
+    "pmid": 16704781,
+    "doi": "10.3201/eid1203.050622"
+  },
+  "metadata": {
+    "units": "percentage",
+    "sample_size": 2,
+    "region": "Watsa, Democratic Republic of the Congo",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": null
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "Serosurvey conducted in 2002 of household and community contacts of Marburg haemorrhagic fever patients from the Durba and Watsa outbreak in the Democratic Republic of the Congo, October 1998 to August 2000, with measuring the frequency of asymptomatic infection among its stated aims. Of 237 identified contacts of 73 patients, 121 (51%) participated, with intense unprotected exposure (68% high-level physical contact). Two participants were anti-Marburg IgG positive and both reported illness after exposure, one with six general symptoms and one with a haemorrhagic fever syndrome; a third infection identified epidemiologically among contacts who could not be sampled was also symptomatic. The value is therefore 0 of the 2 serologically confirmed infections, which carries almost no precision and has no confidence interval; the authors conclude that silent or barely symptomatic infection was uncommon in this outbreak rather than impossible. Seroprevalence among these contacts was 1.65% (95% CI 0.2-5.8%), indistinguishable from the 1.64% reported locally in the general population, so no excess of silent infection was found despite heavy exposure. Serology required positivity on both ELISA and immunofluorescence, and antibody persistence was verified in previously seropositive individuals. Two limitations run in opposite directions: participation was only 51% with incomplete contact lists, which could miss infections, while the median 24-month gap between index onset and interview would tend to under-report mild illness and so inflate rather than deflate the apparent asymptomatic proportion. Both seropositive contacts were also gold miners and independently at risk of primary transmission. Population seroprevalence surveys of around 1% are sometimes read as evidence of asymptomatic transmission but measure antibody prevalence rather than this parameter, and the systematic review by Cuomo-Dannenburg et al. (2024, doi:10.1016/S1473-3099(23)00515-7) identifies no well-characterised asymptomatic proportion for Marburg virus."
+},
+{
   "disease": "SARS",
   "pathogen": "SARS-CoV-1",
   "epi_name": "offspring distribution",

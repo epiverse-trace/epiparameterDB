@@ -12312,6 +12312,138 @@
 },
 {
   "disease": "COVID-19",
+  "pathogen": "SARS-CoV-2",
+  "epi_name": "presymptomatic transmission proportion",
+  "probability_distribution": {
+    "prob_distribution": null,
+    "parameters": { },
+    "offset": 0
+  },
+  "summary_statistics": {
+    "mean": 44,
+    "mean_ci_limits": [30, 57],
+    "mean_ci": 95
+  },
+  "citation": {
+    "author": [
+      {
+        "given": "Xi",
+        "family": "He"
+      },
+      {
+        "given": "Eric H. Y.",
+        "family": "Lau"
+      },
+      {
+        "given": "Peng",
+        "family": "Wu"
+      },
+      {
+        "given": "Xilong",
+        "family": "Deng"
+      },
+      {
+        "given": "Jian",
+        "family": "Wang"
+      },
+      {
+        "given": "Xinxin",
+        "family": "Hao"
+      },
+      {
+        "given": "Yiu Chung",
+        "family": "Lau"
+      },
+      {
+        "given": "Jessica Y.",
+        "family": "Wong"
+      },
+      {
+        "given": "Yujuan",
+        "family": "Guan"
+      },
+      {
+        "given": "Xinghua",
+        "family": "Tan"
+      },
+      {
+        "given": "Xiaoneng",
+        "family": "Mo"
+      },
+      {
+        "given": "Yanqing",
+        "family": "Chen"
+      },
+      {
+        "given": "Baolin",
+        "family": "Liao"
+      },
+      {
+        "given": "Weilie",
+        "family": "Chen"
+      },
+      {
+        "given": "Fengyu",
+        "family": "Hu"
+      },
+      {
+        "given": "Qing",
+        "family": "Zhang"
+      },
+      {
+        "given": "Mingqiu",
+        "family": "Zhong"
+      },
+      {
+        "given": "Yanrong",
+        "family": "Wu"
+      },
+      {
+        "given": "Lingzhai",
+        "family": "Zhao"
+      },
+      {
+        "given": "Fuchun",
+        "family": "Zhang"
+      },
+      {
+        "given": "Benjamin J.",
+        "family": "Cowling"
+      },
+      {
+        "given": "Fang",
+        "family": "Li"
+      },
+      {
+        "given": "Gabriel M.",
+        "family": "Leung"
+      }
+    ],
+    "title": "Temporal dynamics in viral shedding and transmissibility of COVID-19",
+    "journal": "Nature Medicine",
+    "year": 2020,
+    "pmid": 32296168,
+    "doi": "10.1038/s41591-020-0869-5"
+  },
+  "metadata": {
+    "units": "percentage",
+    "sample_size": 77,
+    "region": "Guangzhou, China",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": "mle"
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "Infectiousness profile inferred from 77 infector-infectee transmission pairs, combined with throat swab viral shedding data from 94 laboratory-confirmed patients in Guangzhou, China in early 2020, before any variant designations. Infectiousness was inferred to peak at or just before symptom onset. The value is the proportion of secondary cases infected during the index case's presymptomatic stage, so the denominator is transmission by cases who went on to develop symptoms. The figures recorded here are those of the 2020 author correction (doi:10.1038/s41591-020-1016-z), which fixed a likelihood error that gave zero probability to the two pairs with the most negative serial intervals and added a normalisation factor for uncertainty in index onset dates. The point estimate is unchanged at 44% but the confidence interval narrowed from the originally published 25-69% to 30-57%, so the widely cited wider interval is superseded. The correction also revised inferred start of infectiousness from 2.3 to 12.3 days before onset, although infectiousness rises substantially only about 5 to 6 days before onset. A sensitivity analysis fixing the start of infectiousness at 5, 8 and 11 days before onset gave 37-48%. The setting had substantial household clustering, active case finding and quarantine outside the home, all of which truncate post-onset transmission and so raise this proportion. The parameter is strongly model dependent: re-analysing transmission pair data with a mechanistic model in which infectiousness and symptoms are not independent, Hart et al. (2021, doi:10.7554/eLife.65534) obtained 65% (95% CrI 53-77%) under their best-fitting model against 49% (43-56%) under the independence assumption used here and by others."
+},
+{
+  "disease": "COVID-19",
   "pathogen": "SARS-CoV-2 Alpha",
   "epi_name": "offspring distribution",
   "probability_distribution": {

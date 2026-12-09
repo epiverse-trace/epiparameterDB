@@ -8595,6 +8595,62 @@
 },
 {
   "disease": "Ebola Virus Disease",
+  "pathogen": "Ebola Virus",
+  "epi_name": "asymptomatic proportion",
+  "probability_distribution": {
+    "prob_distribution": null,
+    "parameters": { },
+    "offset": 0
+  },
+  "summary_statistics": {
+    "mean": 27.1,
+    "mean_ci_limits": [14.5, 39.6],
+    "mean_ci": 95
+  },
+  "citation": {
+    "author": [
+      {
+        "given": "Natalie E.",
+        "family": "Dean"
+      },
+      {
+        "given": "M. Elizabeth",
+        "family": "Halloran"
+      },
+      {
+        "given": "Yang",
+        "family": "Yang"
+      },
+      {
+        "given": "Ira M.",
+        "family": "Longini"
+      }
+    ],
+    "title": "Transmissibility and pathogenicity of Ebola virus: a systematic review and meta-analysis of household secondary attack rate and asymptomatic infection",
+    "journal": "Clinical Infectious Diseases",
+    "year": 2016,
+    "pmid": 26932131,
+    "doi": "10.1093/cid/ciw114"
+  },
+  "metadata": {
+    "units": "percentage",
+    "sample_size": null,
+    "region": "Mixed",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": null
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "Meta-analysis estimating that 27.1% (95% CI 14.5-39.6%) of Ebola virus infections are asymptomatic, with significant heterogeneity across contributing estimates (P < 0.001). Included studies reported either seroprevalence among asymptomatic contacts or symptom prevalence among antibody-positive survivors. Sample size is not recorded because the pooled denominator could not be established, and no species label is given because the species composition of the contributing serosurveys could not be verified; the publisher blocks full-text retrieval, so these details come from the abstract and indexed text rather than the full methods. The parameter is contested. Asymptomatic status in the contributing studies rests on serology combined with symptom report rather than prospective follow-up, and seropositivity alone does not establish asymptomatic infection. Bower and Glynn (2017, doi:10.1038/sdata.2016.133) pooled eight contact studies, all of them Zaire ebolavirus, finding 3.3% (95% CI 2.4-4.4%) seroprevalence among contacts reporting no symptoms, and Glynn et al. (2017, doi:10.1016/S1473-3099(17)30111-1) found 2.6% of symptom-free household members seropositive against 12.0% of symptomatic ones; both are seroprevalences among asymptomatic people and so are not comparable with 27.1%. A later Zaire ebolavirus serosurvey in Likati, Democratic Republic of the Congo (Tshiani Mbaya et al. 2026, doi:10.1093/ofid/ofag397) found 14 of 33 seropositive contacts (42%) reported no symptoms."
+},
+{
+  "disease": "Ebola Virus Disease",
   "pathogen": "Ebola Virus Sudan",
   "epi_name": "basic reproduction number",
   "probability_distribution": {

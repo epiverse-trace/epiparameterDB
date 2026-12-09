@@ -2434,6 +2434,86 @@
 },
 {
   "disease": "Influenza",
+  "pathogen": "Influenza-A-H1N1pdm",
+  "epi_name": "asymptomatic proportion",
+  "probability_distribution": {
+    "prob_distribution": null,
+    "parameters": { },
+    "offset": 0
+  },
+  "summary_statistics": {
+    "mean": 36,
+    "mean_ci_limits": [32, 40],
+    "mean_ci": 95
+  },
+  "citation": {
+    "author": [
+      {
+        "given": "Tim K.",
+        "family": "Tsang"
+      },
+      {
+        "given": "Can",
+        "family": "Wang"
+      },
+      {
+        "given": "Vicky J.",
+        "family": "Fang"
+      },
+      {
+        "given": "Ranawaka A. P. M.",
+        "family": "Perera"
+      },
+      {
+        "given": "Hau Chi",
+        "family": "So"
+      },
+      {
+        "given": "Dennis K. M.",
+        "family": "Ip"
+      },
+      {
+        "given": "Gabriel M.",
+        "family": "Leung"
+      },
+      {
+        "given": "J. S. Malik",
+        "family": "Peiris"
+      },
+      {
+        "given": "Simon",
+        "family": "Cauchemez"
+      },
+      {
+        "given": "Benjamin J.",
+        "family": "Cowling"
+      }
+    ],
+    "title": "Reconstructing household transmission dynamics to estimate the infectiousness of asymptomatic influenza virus infections",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "year": 2023,
+    "pmid": 37549267,
+    "doi": "10.1073/pnas.2304750120"
+  },
+  "metadata": {
+    "units": "percentage",
+    "sample_size": 712,
+    "region": "Hong Kong",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": "bayesian"
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "Bayesian individual-based household transmission model fitted to 727 households and 2,515 members followed through the first wave of the 2009 A(H1N1)pdm09 pandemic in Hong Kong, drawn from two community-based randomised trials of influenza vaccination. Infection was defined as a fourfold or greater rise in paired serum antibody titres or a positive PCR on any swab, so the denominator of 712 infections includes those that never came to medical attention; infection was identified in 397 of 625 children (64%) and 315 of 1,239 adults (25%), and almost all participants had a pre-season HAI titre below 10. Asymptomatic means reporting no symptom at all during follow-up, the stricter of the two definitions in common use, so a single symptom such as a runny nose counts as symptomatic. The stored figure is the model-based overall estimate and the interval is a credible interval; the directly observed symptomatic proportion was 64%, and model estimates were 68% (95% CrI 63-72%) symptomatic in children and 59% (95% CrI 53-64%) in adults. Under the looser acute respiratory illness definition only 46% of infections qualified, implying 54% without ARI, so definition alone moves this parameter by roughly 18 percentage points. The cohort is a vaccine trial population in a single city. The systematic review by Leung et al. (2015, doi:10.1097/EDE.0000000000000340) shows how much design matters here, pooling 16% (95% CI 13-19%) across virologically confirmed outbreak investigations against 65-85% in longitudinal serological studies adjusted for background illness."
+},
+{
+  "disease": "Influenza",
   "pathogen": "Influenza-A-H2N2",
   "epi_name": "basic reproduction number",
   "probability_distribution": {

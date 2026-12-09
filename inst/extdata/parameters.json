@@ -2133,6 +2133,164 @@
 },
 {
   "disease": "Influenza",
+  "pathogen": "Influenza-A H5N1",
+  "epi_name": "asymptomatic proportion",
+  "probability_distribution": {
+    "prob_distribution": null,
+    "parameters": { },
+    "offset": 0
+  },
+  "summary_statistics": {
+    "mean": 50
+  },
+  "citation": {
+    "author": [
+      {
+        "given": "Alexandra M.",
+        "family": "Mellis"
+      },
+      {
+        "given": "Joseph",
+        "family": "Coyle"
+      },
+      {
+        "given": "Kristen E.",
+        "family": "Marshall"
+      },
+      {
+        "given": "Aaron M.",
+        "family": "Frutos"
+      },
+      {
+        "given": "Jordan",
+        "family": "Singleton"
+      },
+      {
+        "given": "Cara",
+        "family": "Drehoff"
+      },
+      {
+        "given": "Angiezel",
+        "family": "Merced-Morales"
+      },
+      {
+        "given": "H. Pamela",
+        "family": "Pagano"
+      },
+      {
+        "given": "Rachel O.",
+        "family": "Alade"
+      },
+      {
+        "given": "Elizabeth B.",
+        "family": "White"
+      },
+      {
+        "given": "Emma K.",
+        "family": "Noble"
+      },
+      {
+        "given": "Crystal",
+        "family": "Holiday"
+      },
+      {
+        "given": "Feng",
+        "family": "Liu"
+      },
+      {
+        "given": "Stacie",
+        "family": "Jefferson"
+      },
+      {
+        "given": "Zhu-Nan",
+        "family": "Li"
+      },
+      {
+        "given": "F. Liani",
+        "family": "Gross"
+      },
+      {
+        "given": "Sonja J.",
+        "family": "Olsen"
+      },
+      {
+        "given": "Vivien G.",
+        "family": "Dugan"
+      },
+      {
+        "given": "Carrie",
+        "family": "Reed"
+      },
+      {
+        "given": "Sascha",
+        "family": "Ellington"
+      },
+      {
+        "given": "Sophia",
+        "family": "Montoya"
+      },
+      {
+        "given": "Allison",
+        "family": "Kohnen"
+      },
+      {
+        "given": "Ginger",
+        "family": "Stringer"
+      },
+      {
+        "given": "Nisha",
+        "family": "Alden"
+      },
+      {
+        "given": "Peter",
+        "family": "Blank"
+      },
+      {
+        "given": "Derick",
+        "family": "Chia"
+      },
+      {
+        "given": "Natasha",
+        "family": "Bagdasarian"
+      },
+      {
+        "given": "Rachel",
+        "family": "Herlihy"
+      },
+      {
+        "given": "Sarah",
+        "family": "Lyon-Callo"
+      },
+      {
+        "given": "Min Z.",
+        "family": "Levine"
+      }
+    ],
+    "title": "Serologic evidence of recent infection with highly pathogenic avian influenza A(H5) virus among dairy workers - Michigan and Colorado, June-August 2024",
+    "journal": "MMWR Morbidity and Mortality Weekly Report",
+    "year": 2024,
+    "pmid": 39509348,
+    "doi": "10.15585/mmwr.mm7344a3"
+  },
+  "metadata": {
+    "units": "percentage",
+    "sample_size": 8,
+    "region": "Michigan and Colorado, USA",
+    "transmission_mode": "natural_unknown",
+    "extrinsic": false,
+    "inference_method": null
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": false,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "Serosurvey of dairy farm workers in Michigan and Colorado during June to August 2024, on dairies with laboratory-confirmed highly pathogenic avian influenza A(H5) clade 2.3.4.4b infected herds in the previous 90 days. Of 115 workers enrolled, 8 (7%, 95% CI 3.6-13.1%) had serologic evidence of recent infection, and 4 of those 8 reported no illness, which is the value recorded here. Signs among the symptomatic seropositive workers were predominantly ocular, chiefly eye irritation and discharge. No confidence interval is given for the 4 of 8 proportion. The estimate is likely to be biased upward and the authors say as much: enrolment required workers to report no illness on the day of specimen collection, symptom status came from one interview a median of 49 days after first exposure, and symptom checklists were put only to those who first reported illness, so mild or unremembered illness would be misclassified as asymptomatic. The sample was a convenience sample of volunteers and was not symptom-blind. Serology used microneutralization and a modified haemagglutination inhibition assay against A/Texas/37/2024 requiring a geometric mean titre of at least 1:40 on both, with positive specimens adsorbed to remove cross-reactivity with seasonal influenza antibodies. This estimate concerns the clade 2.3.4.4b B3.13 genotype in United States dairy cattle, which caused predominantly mild conjunctivitis-dominated illness, and should not be assumed to apply to the severe human A(H5N1) disease historically reported from Asia and Egypt. A companion survey of bovine veterinary practitioners (doi:10.15585/mmwr.mm7404a2) found 3 of 150 seropositive, none aware of working with affected cattle. By contrast a meta-analysis of A(H5N1) serosurveys (Chen et al. 2020, doi:10.1186/s12916-020-01836-y) found seroprevalence of 0 to 0.6% in poultry-exposed populations and concluded that subclinical and mild infections are uncommon, but that is a seroprevalence among exposed people rather than a proportion of infections and does not estimate this parameter."
+},
+{
+  "disease": "Influenza",
   "pathogen": "Influenza-A H7N7",
   "epi_name": "offspring distribution",
   "probability_distribution": {

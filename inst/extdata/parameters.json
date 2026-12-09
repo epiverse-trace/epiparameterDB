@@ -9942,6 +9942,56 @@
   "notes": "All 255 laboratory-confirmed MERS-CoV cases reported in Jeddah, Saudi Arabia between 1 January and 16 May 2014, of which 64 (25.1%) were recorded as asymptomatic, 41 of them healthcare personnel. This is the proportion asymptomatic at detection rather than the proportion never developing symptoms: status came from Ministry of Health coding assigned at detection with no follow-up. The authors reached 33 of the 64 by telephone and 26 of those reported at least one respiratory symptom in the month before testing, so the number never developing symptoms is far below 64 and the proportion is likely nearer 5% than 25%, although the paper reports no adjusted estimate and the 31 not reached could not be assessed. Asymptomatic cases were found by contact tracing and healthcare worker screening. The case definition changed on 13 May 2014 to also require clinical or radiologic evidence, so ascertainment was not constant across the period. No confidence intervals are reported. The denominator is confirmed cases from hospital and screening-based surveillance rather than all infections, so it is enriched for severe disease. Note that the paper reports 40 symptomatic and 41 asymptomatic healthcare personnel against 78 overall, which does not reconcile."
 },
 {
+  "disease": "MERS",
+  "pathogen": "MERS-CoV",
+  "epi_name": "presymptomatic transmission proportion",
+  "probability_distribution": {
+    "prob_distribution": null,
+    "parameters": { },
+    "offset": 0
+  },
+  "summary_statistics": {
+    "mean": 0
+  },
+  "citation": {
+    "author": [
+      {
+        "given": "Yehya",
+        "family": "Althobaity"
+      },
+      {
+        "given": "Jianhong",
+        "family": "Wu"
+      },
+      {
+        "given": "Michael J.",
+        "family": "Tildesley"
+      }
+    ],
+    "title": "A comparative analysis of epidemiological characteristics of MERS-CoV and SARS-CoV-2 in Saudi Arabia",
+    "journal": "Infectious Disease Modelling",
+    "year": 2022,
+    "pmid": 35938094,
+    "doi": "10.1016/j.idm.2022.07.002"
+  },
+  "metadata": {
+    "units": "percentage",
+    "sample_size": null,
+    "region": "Saudi Arabia",
+    "transmission_mode": "natural_human_to_human",
+    "extrinsic": false,
+    "inference_method": "mle"
+  },
+  "method_assessment": {
+    "truncation": null,
+    "discretised": false,
+    "censored": true,
+    "right_truncated": false,
+    "phase_bias_adjusted": false
+  },
+  "notes": "Derived from incubation period and serial interval distributions fitted by maximum likelihood, with exposure interval censoring, to contact tracing and line list data for MERS-CoV cases in Saudi Arabia. The fitted mean incubation period was 7.21 days (95% CI 6.59-7.85) and the mean serial interval 14.13 days (95% CI 13.9-14.7). The presymptomatic fraction was then obtained by jointly sampling 50,000 incubation period and serial interval pairs allowing for their correlation, and taking the proportion of samples in which the serial interval was shorter than the incubation period, so transmission preceded the infector's symptom onset. The result was 0 for all three strata the authors examined: all cases, early cases and late cases. Applying the same method to COVID-19 cases in the same dataset gave 0.76, which shows the method returns non-zero values when the data support them. No uncertainty is reported around the zero. MAIN WEAKNESS: the result is driven entirely by the fitted serial interval exceeding the incubation period by about 7 days, and that serial interval sits at the extreme upper end of the published range. The authors acknowledge it differs markedly from the 7.6 days of Assiri et al. (2013) and from Cauchemez et al.; with a shorter serial interval the fraction would exceed zero. Every published MERS-CoV serial interval does however exceed the incubation period, so a value at or near zero is robust in direction even if the exact zero is not. The reported 95% CI on the serial interval is also implausibly narrow for interval-censored data. The correlation of 0.7 between serial interval and incubation period used for MERS-CoV is not shown to be derived from the data, unlike the corresponding figure for COVID-19. Sample size is not recorded because the number of MERS-CoV transmission pairs contributing is not stated, and the description of the line list cut-off date conflicts with the reported date of the first case."
+},
+{
   "disease": "COVID-19",
   "pathogen": "SARS-CoV-2",
   "epi_name": "incubation period",

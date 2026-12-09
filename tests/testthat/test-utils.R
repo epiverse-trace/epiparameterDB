@@ -3,7 +3,7 @@
 }
 
 test_that(".cite_author works as expected for 1 author", {
-  expect_identical(.cite_author(db[[27]]), "Pavlin")
+  expect_identical(.cite_author(db[[41]]), "Pavlin")
 })
 
 test_that(".cite_author works as expected for 2 authors", {
@@ -15,5 +15,5 @@ test_that(".cite_author works as expected for > 2 authors", {
 })
 
 test_that(".cite_author works as expected for org author", {
-  expect_identical(.cite_author(db[[64]]), "The Ebola Outbreak Epidemiology Team et al.")
+  expect_identical(.cite_author(db[[81]]), "The Ebola Outbreak Epidemiology Team et al.")
 })
